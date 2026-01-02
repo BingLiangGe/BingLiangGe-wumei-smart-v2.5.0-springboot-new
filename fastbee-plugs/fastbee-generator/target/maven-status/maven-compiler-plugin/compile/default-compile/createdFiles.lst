@@ -1,0 +1,14 @@
+com\fastbee\generator\util\VelocityUtils.class
+com\fastbee\generator\controller\GenController.class
+com\fastbee\generator\service\IGenTableService.class
+com\fastbee\generator\domain\GenTable.class
+com\fastbee\generator\mapper\GenTableColumnMapper.class
+com\fastbee\generator\domain\GenTableColumn.class
+com\fastbee\generator\util\GenUtils.class
+com\fastbee\generator\mapper\GenTableMapper.class
+com\fastbee\generator\config\GenConfig.class
+com\fastbee\generator\service\GenTableColumnServiceImpl.class
+com\fastbee\generator\service\GenTableServiceImpl.class
+com\fastbee\generator\util\VelocityInitializer.class
+com\fastbee\generator\service\IGenTableColumnService.class
+com\fastbee\generator\config\MyBatisDataSourceMonitor.class

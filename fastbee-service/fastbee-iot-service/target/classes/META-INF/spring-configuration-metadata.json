@@ -1,0 +1,62 @@
+{
+  "groups": [
+    {
+      "name": "emqx",
+      "type": "com.fastbee.iot.model.EmqxApiConfig",
+      "sourceType": "com.fastbee.iot.model.EmqxApiConfig"
+    },
+    {
+      "name": "spring.datasource.dynamic.datasource.taos",
+      "type": "com.fastbee.iot.tdengine.config.TDengineConfig",
+      "sourceType": "com.fastbee.iot.tdengine.config.TDengineConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "emqx.api-key",
+      "type": "java.lang.String",
+      "sourceType": "com.fastbee.iot.model.EmqxApiConfig"
+    },
+    {
+      "name": "emqx.api-secret",
+      "type": "java.lang.String",
+      "sourceType": "com.fastbee.iot.model.EmqxApiConfig"
+    },
+    {
+      "name": "emqx.host",
+      "type": "java.lang.String",
+      "sourceType": "com.fastbee.iot.model.EmqxApiConfig"
+    },
+    {
+      "name": "emqx.port",
+      "type": "java.lang.String",
+      "sourceType": "com.fastbee.iot.model.EmqxApiConfig"
+    },
+    {
+      "name": "spring.datasource.dynamic.datasource.taos.db-name",
+      "type": "java.lang.String",
+      "sourceType": "com.fastbee.iot.tdengine.config.TDengineConfig"
+    },
+    {
+      "name": "spring.datasource.dynamic.datasource.taos.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.fastbee.iot.tdengine.config.TDengineConfig"
+    },
+    {
+      "name": "spring.datasource.dynamic.datasource.taos.password",
+      "type": "java.lang.String",
+      "sourceType": "com.fastbee.iot.tdengine.config.TDengineConfig"
+    },
+    {
+      "name": "spring.datasource.dynamic.datasource.taos.url",
+      "type": "java.lang.String",
+      "sourceType": "com.fastbee.iot.tdengine.config.TDengineConfig"
+    },
+    {
+      "name": "spring.datasource.dynamic.datasource.taos.username",
+      "type": "java.lang.String",
+      "sourceType": "com.fastbee.iot.tdengine.config.TDengineConfig"
+    }
+  ],
+  "hints": []
+}
